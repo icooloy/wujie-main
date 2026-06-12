@@ -1,0 +1,11 @@
+{
+  "name": "@wujie-main/store",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "dependencies": {
+    "pinia": "^2.3.0"
+  }
+}

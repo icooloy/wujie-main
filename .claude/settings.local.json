@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(pnpm --version)",
+      "Bash(yarn --version)",
+      "WebSearch",
+      "Bash(curl -s \"https://raw.githubusercontent.com/Tencent/wujie/main/packages/wujie-vue3/README.md\")",
+      "Bash(curl -s \"https://api.github.com/repos/vbenjs/vue-vben-admin/releases/latest\")",
+      "Bash(curl -s \"https://unpkg.com/wujie-vue3@latest/README.md\")",
+      "Bash(curl -s \"https://unpkg.com/wujie@latest/README.md\")",
+      "Bash(curl -s \"https://unpkg.com/wujie-vue3@2.0.2/README.md\")",
+      "Bash(curl -s \"https://unpkg.com/wujie@2.0.2/README.md\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/vbenjs/vue-vben-admin/main/docs/guide/introduction.md\")",
+      "Bash(curl -s \"https://raw.githubusercontent.com/vbenjs/vue-vben-admin/main/docs/guide/develop.md\")",
+      "Bash(curl -s \"https://api.github.com/repos/vbenjs/vue-vben-admin/contents\")",
+      "Bash(pnpm install:*)",
+      "Bash(npx vite:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}
